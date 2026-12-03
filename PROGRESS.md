@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-03_
+_Última actualización: 2026-12-04_
 
 ## ✅ Completado
 
@@ -30,11 +30,15 @@ _Última actualización: 2026-12-03_
 | RAY-30 | Zou | **Include** | Extraído y verificado contra el PDF |
 | RAY-37 | Fleiderman | **Include** (2026-12-03) | Cohorte Tipo C toracolumbar completa (n=64), extraído y verificado |
 | COCH-02 | ChiCTR2600128437 | **Exclude** (2026-11-18) | Confirmado por el PI — registro de ensayo sin publicación de resultados |
-| COCH-03 | El Hewala | Pendiente | Versión completa 2019 localizada, acceso abierto — **sigue sin llegar el PDF** |
+| COCH-03 | El Hewala | **Exclude** (2026-12-04) | Versión completa 2019 leída — compara técnica Qx (LSF vs SSFIS), no subgrupo AO; población neurológicamente intacta |
 | COCH-04 | Pandey | **Exclude** (2026-12-03) | Compara técnica Qx, no subgrupo AO; población neurológicamente intacta |
 | COCH-10 | Jaiswal | Exclude | No diferencia resultado por tipo AO |
 
-**Resumen: 4 Include, 10 Exclude, 1 pendiente** (falta solo El Hewala 2019 — el PDF nunca llegó en la última tanda de 4 archivos).
+**Resumen: 4 Include, 11 Exclude, 0 pendientes — SCREENING DE TEXTO COMPLETO CERRADO (2026-12-04).**
+
+### Nota final — El Hewala (COCH-03), cerrado
+
+Llegó el PDF de la versión completa (Egyptian Spine Journal 2019;30(1):2-11, acceso abierto, n=50). Es un ensayo comparativo prospectivo no aleatorizado de **técnica quirúrgica** (fijación larga vs. corta con tornillo intermedio) en fracturas toracolumbares A3/A4, con población **exclusivamente neurológicamente intacta** por criterio de inclusión (no se puede evaluar recuperación neurológica) y sin desglose de ningún outcome por subtipo A3 vs A4 — ni siquiera se reporta el conteo de A3 vs A4 por grupo. Mismo patrón de exclusión que Pandey y Tee. Con esto, los 15 registros de texto completo quedan con decisión final.
 
 ### Estudios Include — resumen de los 6 "brazos" extraídos
 
@@ -48,14 +52,6 @@ _Última actualización: 2026-12-03_
 | Fleiderman 2008 | toracolumbar | C | 64 | 7/14 (50% de los con déficit parcial); 0/27 con déficit completo | 11/64 (17%) a 30 días |
 
 Ningún estudio comparte simultáneamente región + subtipo AO exacto con otro, salvo Tipo C como categoría amplia (Donnarumma, Adegeest-C, Fleiderman — pero en 3 regiones/poblaciones distintas).
-
-### Nota — El Hewala (COCH-03)
-
-El abstract de congreso que teníamos (Global Spine J. 2017;7(2 Suppl):53S) es la versión preliminar. Hay una versión completa, de acceso abierto:
-
-> ElHewala T, ElAdawy A. Could Intermediate Screw in Thoracolumbar Fracture Fixation Save Motion Levels? Egyptian Spine Journal. 2019;30(1):2-11. doi:10.21608/ESJ.2019.10129.1092 — DOAJ, n=50 (25+25), 2009-2014.
-
-Por la regla de datos duplicados del protocolo (§4.2: usar la publicación con mayor n/seguimiento), usar esta versión en vez del abstract de 2017.
 
 ## Extracción de datos — 4 Include (6 brazos), verificada contra los PDFs completos
 
@@ -104,11 +100,11 @@ Esto implica un **cambio respecto a lo registrado en PROSPERO** (que planteaba m
 - Figura 1 (diagrama de flujo PRISMA 2020) — no insertada todavía, solo referenciada como "(to be inserted)".
 - Autores/contribuciones/financiamiento/conflictos de interés.
 - Los 2 temas abiertos de Adegeest (región mezclada, ventana de 30 días) están documentados como limitación explícita en el texto, pero decime si querés que los resuelva de otra manera antes de la versión final.
-- Si llega El Hewala, se incorpora como un quinto estudio (no cambiaría el veredicto de síntesis narrativa: no comparte región+subtipo con ninguno de los otros 4).
+- **El texto del manuscrito (Resultados, DRAFT STATUS) todavía dice "10 excluidos / 1 pendiente (El Hewala)" — hay que actualizarlo a "11 excluidos / 0 pendientes" ahora que cerró el screening (próxima tarea inmediata).**
 
 ## ⬜ Pendiente
 
-1. Conseguir el texto completo de El Hewala 2019 (único que falta de los 15).
+1. Actualizar el manuscrito con el cierre de El Hewala (11 Exclude, 0 pendientes) — próximo paso inmediato.
 2. Extracción de datos + NOS/RoB2 de los 4 Include (6 brazos) — con segundo evaluador independiente.
 3. Resolver los 2 temas abiertos de Adegeest (región mezclada, ventana de 30 días) — hoy documentados como limitación, pero podrían resolverse con más información.
 4. Insertar el diagrama de flujo PRISMA 2020 (Figura 1).
@@ -118,6 +114,5 @@ Esto implica un **cambio respecto a lo registrado en PROSPERO** (que planteaba m
 
 ## Próximo paso inmediato
 
-1. Revisar el borrador completo del manuscrito y marcar qué secciones ajustar.
+1. Actualizar el manuscrito (Resultados + DRAFT STATUS) con el cierre definitivo del screening (4 Include, 11 Exclude, 0 pendientes).
 2. Conseguir un segundo evaluador (Matías u otro) para el NOS y la extracción de los 4 estudios ya cargados.
-3. Si llega El Hewala, incorporarlo.
