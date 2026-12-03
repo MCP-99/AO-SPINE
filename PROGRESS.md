@@ -96,23 +96,23 @@ Esto implica un **cambio respecto a lo registrado en PROSPERO** (que planteaba m
 
 **Borrador completo** (`manuscript/AO_Spine_manuscript_draft_full.docx`, 14 páginas): Introducción, Métodos (con el pivote documentado), Resultados (con Tabla 1 de características, Tabla 2 de outcomes por brazo, y síntesis narrativa por outcome: recuperación neurológica, complicaciones quirúrgicas, reoperación, PROMs, riesgo de sesgo), Discusión (incluyendo Limitaciones e Implicaciones para investigación futura), Conclusión, y Referencias (10 citas). Reemplaza al archivo anterior de solo Introducción/Métodos.
 
+**Ya resuelto (2026-12-04):**
+- Autores en orden final: **Matías Costa Paz, Ignacio Yaven, Enrique Gobbi** (confirmado por el PI).
+- Author Contributions (contribución equitativa de los 3 autores), Funding (sin financiamiento externo) y Conflict of Interest (sin conflictos) — agregados al manuscrito.
+
 **Todavía placeholder / pendiente dentro del manuscrito:**
 - Figura 1 (diagrama de flujo PRISMA 2020) — no insertada todavía, solo referenciada como "(to be inserted)".
-- Autores/contribuciones/financiamiento/conflictos de interés.
 - Los 2 temas abiertos de Adegeest (región mezclada, ventana de 30 días) están documentados como limitación explícita en el texto, pero decime si querés que los resuelva de otra manera antes de la versión final.
-- **El texto del manuscrito (Resultados, DRAFT STATUS) todavía dice "10 excluidos / 1 pendiente (El Hewala)" — hay que actualizarlo a "11 excluidos / 0 pendientes" ahora que cerró el screening (próxima tarea inmediata).**
 
 ## ⬜ Pendiente
 
-1. Actualizar el manuscrito con el cierre de El Hewala (11 Exclude, 0 pendientes) — próximo paso inmediato.
-2. Extracción de datos + NOS/RoB2 de los 4 Include (6 brazos) — con segundo evaluador independiente.
-3. Resolver los 2 temas abiertos de Adegeest (región mezclada, ventana de 30 días) — hoy documentados como limitación, pero podrían resolverse con más información.
-4. Insertar el diagrama de flujo PRISMA 2020 (Figura 1).
-5. Completar autores/contribuciones/financiamiento/conflictos de interés y pulir referencias.
-6. Decidir enmienda PROSPERO (punto 5 de arriba) y protocolo EN/ES (punto 4).
-7. Sometimiento a Global Spine Journal.
+1. Extracción de datos + NOS/RoB2 de los 4 Include (6 brazos) — con segundo evaluador independiente.
+2. Resolver los 2 temas abiertos de Adegeest (región mezclada, ventana de 30 días) — hoy documentados como limitación, pero podrían resolverse con más información.
+3. Insertar el diagrama de flujo PRISMA 2020 (Figura 1).
+4. Decidir enmienda PROSPERO (punto 5 de "Decisiones pendientes") y protocolo EN/ES (punto 4).
+5. Sometimiento a Global Spine Journal.
 
 ## Próximo paso inmediato
 
-1. Actualizar el manuscrito (Resultados + DRAFT STATUS) con el cierre definitivo del screening (4 Include, 11 Exclude, 0 pendientes).
+1. Armar el diagrama de flujo PRISMA 2020 (Figura 1).
 2. Conseguir un segundo evaluador (Matías u otro) para el NOS y la extracción de los 4 estudios ya cargados.
