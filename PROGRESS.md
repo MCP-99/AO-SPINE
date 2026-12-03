@@ -11,7 +11,8 @@ _Última actualización: 2026-12-03_
 - **Screening de título/abstract CERRADO** (confirmado por el PI, 2026-10-21) — 15 artículos pasaron a texto completo, 32 excluidos.
 - Lista de los 15 en formato Vancouver enviada a la biblioteca CEMIC (`screening/fulltext_request_list_vancouver.md`).
 - Infraestructura del repositorio: formulario de extracción de datos, templates de riesgo de sesgo (NOS / RoB 2.0), script R de metaanálisis, planilla de elegibilidad a texto completo.
-- **Borrador de manuscrito — Introducción y Métodos** — `manuscript/AO_Spine_manuscript_draft_intro_methods.docx`.
+- **Pivote a síntesis narrativa confirmado por el PI (2026-12-03)** — ver sección de abajo.
+- **Borrador de manuscrito COMPLETO** (Introducción, Métodos, Resultados, Discusión, Conclusión, Referencias) — `manuscript/AO_Spine_manuscript_draft_full.docx` (reemplaza al archivo anterior de solo Introducción/Métodos).
 
 ## Screening de texto completo — estado (15 artículos)
 
@@ -73,23 +74,19 @@ Por la regla de datos duplicados del protocolo (§4.2: usar la publicación con 
 
 **Pendiente para los 4:** segundo evaluador/extractor independiente (protocolo §6.2 y §7 piden 2 personas con reconciliación).
 
-## 🎯 ¿Metaanálisis o revisión narrativa? — Respuesta a la pregunta del PI (2026-12-03)
+## 🎯 Metaanálisis vs. revisión narrativa — CONFIRMADO por el PI (2026-12-03)
 
-Con el screening de texto completo cerrado (salvo El Hewala), la respuesta corta es: **tenés razón — con esta cantidad y heterogeneidad de estudios, un metaanálisis cuantitativo clásico (pooling de todos los subtipos AO) no es viable.** Esto no es un fracaso del proyecto: es un hallazgo real sobre lo poco que se ha publicado comparando outcomes por subtipo AO.
+El PI confirmó el pivote. El manuscrito completo (`manuscript/AO_Spine_manuscript_draft_full.docx`) ya está redactado sobre esta base. Resumen de la lógica aplicada:
 
-**Por qué no alcanza:**
-1. **4 estudios Include (6 "brazos"), y ninguno comparte región + subtipo AO exacto con otro.** Donnarumma (cervical-C), Zou (toracolumbar-A3) y Fleiderman (toracolumbar-C) son, cada uno, el único estudio de su combinación región×subtipo — un metaanálisis necesita ≥2-3 estudios *comparables* por estrato, no solo estudios que midan "algo parecido".
-2. **Adegeest es el único que compara los 3 subtipos (A/B/C) entre sí**, pero mezcla cervical y toracolumbar sin desglose por región (tema pendiente #1 abajo), y mide un outcome distinto (complicaciones a 30 días, no recuperación neurológica) del que miden Donnarumma/Zou/Fleiderman.
-3. **Definiciones de outcome y denominadores no son uniformes**: Donnarumma usa como denominador la cohorte completa (10/22), Zou y Fleiderman usan como denominador los pacientes con déficit basal (28/28 y 7/14) — esto ya es una inconsistencia metodológica entre estudios primarios que un pooling ciego escondería en vez de explicar.
-4. Con *n*=1 estudio por estrato región×subtipo, un IC del 95% calculado por random-effects (DerSimonian-Laird) sería matemáticamente indefinido o trivial (no hay heterogeneidad entre-estudios que estimar) — no aporta nada sobre simplemente reportar el estudio individual.
+1. **4 estudios Include (6 "brazos"), y ninguno comparte región + subtipo AO exacto con otro.** Donnarumma (cervical-C), Zou (toracolumbar-A3) y Fleiderman (toracolumbar-C) son, cada uno, el único estudio de su combinación región×subtipo.
+2. **Adegeest es el único que compara los 3 subtipos (A/B/C) entre sí**, pero mezcla cervical y toracolumbar sin desglose por región, y mide un outcome distinto (complicaciones a 30 días) del que miden Donnarumma/Zou/Fleiderman (recuperación neurológica).
+3. **Denominadores de recuperación neurológica no son uniformes**: Donnarumma usa la cohorte completa (10/22), Zou y Fleiderman usan los pacientes con déficit basal (28/28 y 7/14).
 
-**Lo único defendible como metaanálisis exploratorio:** agrupar los 3 brazos "Tipo C" (Donnarumma n=22, Adegeest n=103, Fleiderman n=64 — total n=189) en un único `metaprop` de tasa de complicaciones, ignorando la región. Es el único subtipo con 3 estudios independientes. Igual lo marcaría como análisis de sensibilidad/exploratorio, no como resultado primario, porque "Tipo C" en cervical, toracolumbar mixto y toracolumbar puro no es exactamente la misma población clínica.
+**⚠️ Ajuste importante respecto a lo que te dije antes (al redactar el manuscrito encontré un problema adicional):** había propuesto un metaanálisis exploratorio de "complicaciones en Tipo C" agrupando Donnarumma + Adegeest-C + Fleiderman. Al revisar la extracción con más detalle para escribir los Resultados, noto que **Donnarumma no mide lo mismo que los otros dos**: su "0/22" es específicamente *complicación neurológica por el tratamiento*, mientras que Adegeest (55/103) y Fleiderman (11/64) miden *complicaciones quirúrgicas/perioperatorias generales* (infección, fístula de LCR, hematoma, etc.). Son constructos distintos — poolearlos sería mezclar peras con manzanas. Eso deja solo 2 estudios (Adegeest-C, Fleiderman) con el mismo constructo, y ni siquiera esos dos se solapan en su IC 95% (Adegeest 53.4% [43.3-63.3] vs. Fleiderman 17.2% [8.9-28.7] — no se tocan). **Decisión final: tampoco se poolean estos dos.** El manuscrito presenta las 6 estimaciones una por una, con su IC 95% exacto (Clopper-Pearson), sin ninguna línea de resumen metaanalítica en ningún punto del trabajo — ni siquiera como análisis exploratorio. Esto es más defendible ante un revisor de Global Spine Journal que forzar un n=2 con ICs que no se tocan.
 
-**Recomendación concreta:** reencuadrar el trabajo como **revisión sistemática con síntesis narrativa/estructurada** (enfoque SWiM — *Synthesis Without Meta-analysis*), que es un diseño PRISMA-reconocido y perfectamente publicable en Global Spine Journal:
-- Reportar cada estudio individualmente (tabla de evidencia + forest-plot-style sin pooling: cada punto con su IC 95%, sin línea de resumen).
-- Agregar, como análisis exploratorio secundario, el `metaprop` de complicaciones en Tipo C (los 3 brazos), con sus limitaciones explícitas (heterogeneidad clínica alta, I² probablemente no interpretable con k=3).
-- Discutir la escasez de evidencia comparativa por subtipo AO como un hallazgo en sí mismo (brecha de investigación) — es un ángulo de discusión fuerte para el paper.
-- Esto implica un **cambio respecto a lo registrado en PROSPERO** (que planteaba metaanálisis). Como ya hicimos con la desviación de EMBASE, hay que **documentarlo explícitamente en Métodos** ("se planificó un metaanálisis; dada la escasez y heterogeneidad de los estudios elegibles, se optó por síntesis narrativa estructurada siguiendo SWiM, con un análisis de subgrupo exploratorio limitado a Tipo C"). Esto puede bastar sin enmienda formal de PROSPERO, pero lo sumo como quinto punto pendiente del PI abajo.
+**Lo que el manuscrito SÍ hace en Métodos:** documenta explícitamente que se evaluó y se descartó esta posibilidad exploratoria, con el razonamiento de arriba — convierte lo que podría verse como una limitación en un punto metodológico sólido.
+
+Esto implica un **cambio respecto a lo registrado en PROSPERO** (que planteaba metaanálisis). Ya está documentado en el nuevo borrador del manuscrito (sección "Study Design and Registration" + "Data Synthesis and Statistical Analysis"), igual que la desviación de EMBASE — no debería hacer falta una enmienda formal en PROSPERO, pero es tu decisión final (punto 5 de "Decisiones pendientes" abajo).
 
 ## ⚠️ Decisiones pendientes del PI
 
@@ -97,26 +94,30 @@ Con el screening de texto completo cerrado (salvo El Hewala), la respuesta corta
 2. **Adegeest mide complicaciones a 30 días**, y el protocolo exige seguimiento mínimo de 3 meses (§4.1). ¿Ese criterio aplica solo al outcome primario (recuperación neurológica), o también excluye este outcome secundario? Nota: Fleiderman también reporta sus complicaciones "precoces" a 30 días, así que ambos quedarían parejos en ese horizonte temporal si se decide incluirlos.
 3. **Timeline de PROSPERO**: fecha de fin registrada **11 de diciembre de 2026** (~1 semana desde hoy), con extracción final, riesgo de sesgo (2do evaluador), síntesis y manuscrito completo todavía pendientes. Con el screening ya cerrado esto es más alcanzable, pero sigue siendo una ventana muy ajustada. ¿Acelerar o enmendar el registro en PROSPERO?
 4. **Protocolo EN vs. ES**: ambos siguen diciendo Cochrane CENTRAL n=9 y total n=60 (el real es n=10/61, ver `search_strategy/search_strategies.md`). ¿Enmienda formal en PROSPERO o alcanza con documentarlo en el manuscrito?
-5. **NUEVO — Metaanálisis vs. síntesis narrativa**: ver sección "🎯 ¿Metaanálisis o revisión narrativa?" arriba. Mi recomendación es pivotar a revisión sistemática con síntesis narrativa estructurada (SWiM) + un metaanálisis exploratorio acotado a Tipo C (3 estudios). Esto es un cambio respecto a lo registrado en PROSPERO y debería documentarse en Métodos como la desviación de EMBASE. ¿De acuerdo?
+5. **[CONFIRMADO 2026-12-03]** Pivote a revisión sistemática con síntesis narrativa estructurada (SWiM), **sin ningún pooling cuantitativo** (ni siquiera el exploratorio de Tipo C — ver nota arriba). Ya reflejado en el manuscrito completo. Solo falta tu OK sobre si esto requiere enmienda formal en PROSPERO o alcanza con la nota en Métodos (mi recomendación: alcanza con la nota, igual que EMBASE).
 
-## ¿Cuándo arrancar el escrito del manuscrito?
+## Estado del manuscrito
 
-**Ya se puede avanzar:** Introducción y Métodos (ya redactados, ver `manuscript/AO_Spine_manuscript_draft_intro_methods.docx` — el párrafo de síntesis estadística de Métodos va a necesitar un ajuste una vez que el PI confirme el punto 5 de arriba).
+**Borrador completo** (`manuscript/AO_Spine_manuscript_draft_full.docx`, 14 páginas): Introducción, Métodos (con el pivote documentado), Resultados (con Tabla 1 de características, Tabla 2 de outcomes por brazo, y síntesis narrativa por outcome: recuperación neurológica, complicaciones quirúrgicas, reoperación, PROMs, riesgo de sesgo), Discusión (incluyendo Limitaciones e Implicaciones para investigación futura), Conclusión, y Referencias (10 citas). Reemplaza al archivo anterior de solo Introducción/Métodos.
 
-**Resultados y Discusión: ya se puede empezar a redactar** — el screening de texto completo está cerrado (4 Include confirmados, solo falta El Hewala, que no cambiaría la conclusión general sobre inviabilidad del metaanálisis clásico aunque se incluya).
+**Todavía placeholder / pendiente dentro del manuscrito:**
+- Figura 1 (diagrama de flujo PRISMA 2020) — no insertada todavía, solo referenciada como "(to be inserted)".
+- Autores/contribuciones/financiamiento/conflictos de interés.
+- Los 2 temas abiertos de Adegeest (región mezclada, ventana de 30 días) están documentados como limitación explícita en el texto, pero decime si querés que los resuelva de otra manera antes de la versión final.
+- Si llega El Hewala, se incorpora como un quinto estudio (no cambiaría el veredicto de síntesis narrativa: no comparte región+subtipo con ninguno de los otros 4).
 
 ## ⬜ Pendiente
 
 1. Conseguir el texto completo de El Hewala 2019 (único que falta de los 15).
-2. Confirmar con el PI el pivote a síntesis narrativa (punto 5 arriba) y, si aprueba, correr el `metaprop` exploratorio de Tipo C.
-3. Extracción de datos + NOS/RoB2 de los 4 Include (6 brazos) — con segundo evaluador independiente.
-4. Resolver los 2 temas abiertos de Adegeest (región mezclada, ventana de 30 días) antes de cerrar la tabla de evidencia.
-5. Resultados, Discusión, Conclusión del manuscrito.
-6. Sometimiento a Global Spine Journal.
+2. Extracción de datos + NOS/RoB2 de los 4 Include (6 brazos) — con segundo evaluador independiente.
+3. Resolver los 2 temas abiertos de Adegeest (región mezclada, ventana de 30 días) — hoy documentados como limitación, pero podrían resolverse con más información.
+4. Insertar el diagrama de flujo PRISMA 2020 (Figura 1).
+5. Completar autores/contribuciones/financiamiento/conflictos de interés y pulir referencias.
+6. Decidir enmienda PROSPERO (punto 5 de arriba) y protocolo EN/ES (punto 4).
+7. Sometimiento a Global Spine Journal.
 
 ## Próximo paso inmediato
 
-1. Ignacio confirma el pivote a revisión narrativa + metaanálisis exploratorio de Tipo C (punto 5 de arriba).
-2. En paralelo, decidir los puntos 1, 2 y 4 (región/ventana de Adegeest, timeline PROSPERO, enmienda EN/ES).
-3. Conseguir un segundo evaluador (Matías u otro) para el NOS y la extracción de los 4 estudios ya cargados.
-4. Si llega El Hewala, incorporarlo (no debería cambiar el veredicto de síntesis narrativa, dado que agregaría un quinto estudio sin solapar región+subtipo con ninguno de los otros 4).
+1. Revisar el borrador completo del manuscrito y marcar qué secciones ajustar.
+2. Conseguir un segundo evaluador (Matías u otro) para el NOS y la extracción de los 4 estudios ya cargados.
+3. Si llega El Hewala, incorporarlo.
