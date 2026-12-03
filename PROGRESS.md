@@ -100,19 +100,19 @@ Esto implica un **cambio respecto a lo registrado en PROSPERO** (que planteaba m
 - Autores en orden final: **Matías Costa Paz, Ignacio Yaven, Enrique Gobbi** (confirmado por el PI).
 - Author Contributions (contribución equitativa de los 3 autores), Funding (sin financiamiento externo) y Conflict of Interest (sin conflictos) — agregados al manuscrito.
 
-**Todavía placeholder / pendiente dentro del manuscrito:**
-- Figura 1 (diagrama de flujo PRISMA 2020) — no insertada todavía, solo referenciada como "(to be inserted)".
+**Ya resuelto (2026-12-04):** Figura 1 (diagrama de flujo PRISMA 2020) generada e insertada en el manuscrito, reemplazando el placeholder (`manuscript/figure1_prisma_flow.png`).
+
+**Único placeholder real que queda dentro del manuscrito:**
 - Los 2 temas abiertos de Adegeest (región mezclada, ventana de 30 días) están documentados como limitación explícita en el texto, pero decime si querés que los resuelva de otra manera antes de la versión final.
 
 ## ⬜ Pendiente
 
 1. Extracción de datos + NOS/RoB2 de los 4 Include (6 brazos) — con segundo evaluador independiente.
 2. Resolver los 2 temas abiertos de Adegeest (región mezclada, ventana de 30 días) — hoy documentados como limitación, pero podrían resolverse con más información.
-3. Insertar el diagrama de flujo PRISMA 2020 (Figura 1).
-4. Decidir enmienda PROSPERO (punto 5 de "Decisiones pendientes") y protocolo EN/ES (punto 4).
-5. Sometimiento a Global Spine Journal.
+3. Decidir enmienda PROSPERO (punto 5 de "Decisiones pendientes") y protocolo EN/ES (punto 4).
+4. Sometimiento a Global Spine Journal.
 
 ## Próximo paso inmediato
 
-1. Armar el diagrama de flujo PRISMA 2020 (Figura 1).
-2. Conseguir un segundo evaluador (Matías u otro) para el NOS y la extracción de los 4 estudios ya cargados.
+1. Conseguir un segundo evaluador (Matías u otro) para el NOS y la extracción de los 4 estudios ya cargados.
+2. Tu decisión sobre los 2 temas abiertos de Adegeest y sobre la enmienda de PROSPERO.
