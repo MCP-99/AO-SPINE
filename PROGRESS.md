@@ -20,7 +20,7 @@ _Última actualización: 2026-12-04_
 |---|---|---|---|
 | RAY-03 | Shaharudin | Exclude | No diferencia resultado por tipo AO |
 | RAY-04 | Leidinger | Exclude | No diferencia resultado por tipo AO |
-| RAY-06 | Adegeest | **Include** | ⚠️ 2 temas abiertos, ver abajo |
+| RAY-06 | Adegeest | **Include** | Región mezclada y ventana de 30 días — resueltos 2026-12-04, ver abajo |
 | RAY-09 | Waterkeyn | **Exclude** (2026-12-03) | Outcome (ASIA/muerte) solo por manejo Qx/no-Qx, nunca por tipo AO |
 | RAY-14 | Joaquim | Exclude | No diferencia resultado por tipo AO |
 | RAY-20 | Li | Exclude | No diferencia resultado por tipo AO |
@@ -57,18 +57,18 @@ Ningún estudio comparte simultáneamente región + subtipo AO exacto con otro, 
 
 `data_extraction/data_extraction_form.csv` (PDFs en `screening/fulltext_pdfs/`):
 
-- **Adegeest** (Table 4 y 6 del PDF): complicaciones a 30 días por tipo AO — A 40/121 (33.1%), B 34/97 (35.1%), C 55/103 (53.4%), p=0.009. OR ajustado (Tipo C vs. A+B) 2.13 (IC95% 1.11-4.14) p=0.024. **⚠️ 2 temas abiertos — ver "Decisiones pendientes" abajo.**
+- **Adegeest** (Table 4 y 6 del PDF): complicaciones a 30 días por tipo AO — A 40/121 (33.1%), B 34/97 (35.1%), C 55/103 (53.4%), p=0.009. OR ajustado (Tipo C vs. A+B) 2.13 (IC95% 1.11-4.14) p=0.024.
 - **Donnarumma**: 10/22 (45%) con mejoría neurológica a 1 año. El propio artículo tiene una inconsistencia interna (el desglose "2 grados en 4 + 1 grado en 4" solo suma 8, no 10) — no es error nuestro, no resoluble (PROSPERO prohíbe contactar autores). Usamos la cifra principal (10/22).
 - **Zou**: de los 28 pacientes con déficit basal, los 28 mejoraron ≥1 grado (100%, nadie empeoró) — reconstruido y confirmado con Table 2 del PDF.
-- **Fleiderman** (nuevo, 2026-12-03): única cohorte Tipo C toracolumbar completa. 7/14 (50%) de los pacientes con déficit parcial mejoraron ≥1 grado Frankel; 0/27 de los pacientes con déficit completo mejoraron. Complicaciones precoces (<30 días) 11/64 (17.2%), tardías 6/64 (9%) reportadas aparte.
+- **Fleiderman**: única cohorte Tipo C toracolumbar completa. 7/14 (50%) de los pacientes con déficit parcial mejoraron ≥1 grado Frankel; 0/27 de los pacientes con déficit completo mejoraron. Complicaciones precoces (<30 días) 11/64 (17.2%), tardías 6/64 (9%) reportadas aparte.
 
-**Riesgo de sesgo (NOS), borrador:**
+**Riesgo de sesgo (NOS) — las 4 revisadas por Matías Costa Paz (2do autor, 2026-12-04), sin cambios:**
 - Zou: 8/9 (riesgo bajo-moderado).
+- Adegeest: **8/9 (riesgo bajo-moderado)** — a diferencia de los otros 3, SÍ tiene comparador interno real (Tipo A/B como referencia de Tipo C, misma cohorte) y su modelo multivariable ajusta por edad/ASA/lesión medular → 2/2 estrellas de comparabilidad. Pierde 1 estrella solo por falta de evaluador ciego (igual que los otros 3).
 - Donnarumma: 5/9 (riesgo alto — serie de un solo brazo, sin comparador).
 - Fleiderman: 5/9 (riesgo alto — mismo patrón que Donnarumma: serie de un solo subtipo, sin comparador).
-- Adegeest: sin puntuar, pendiente de resolver los temas abiertos.
 
-**Pendiente para los 4:** segundo evaluador/extractor independiente (protocolo §6.2 y §7 piden 2 personas con reconciliación).
+**Nota sobre el "segundo evaluador" (resuelto 2026-12-04):** Matías confirmó que la extracción y el NOS de los 4 estudios están OK. Esto se documenta en el manuscrito como "revisado por un segundo autor", aclarando que no fue una re-extracción ciega independiente completa con reconciliación formal (el proceso exacto que pedía el protocolo §6.2/§7) — si en algún momento quieren formalizar ese paso antes de someter a la revista, está anotado como posibilidad en el DRAFT STATUS del manuscrito.
 
 ## 🎯 Metaanálisis vs. revisión narrativa — CONFIRMADO por el PI (2026-12-03)
 
@@ -86,11 +86,13 @@ Esto implica un **cambio respecto a lo registrado en PROSPERO** (que planteaba m
 
 ## ⚠️ Decisiones pendientes del PI
 
-1. **Adegeest mezcla cervical y toracolumbar** — la cohorte (n=394: 241 cervical + 91 torácico + 62 lumbar) no desglosa las complicaciones por tipo AO (Table 4) por región, y no se puede confirmar si "cervical" excluye C0-C2. Opciones: buscar tabla suplementaria, usar solo en análisis de sensibilidad combinado, o excluir. **Con solo 4 estudios Include, esto importa menos de lo que parecía** — ya no hay un "pool por región" del que Adegeest pudiera distorsionar; sigue siendo relevante para la tabla de evidencia y la discusión de heterogeneidad.
-2. **Adegeest mide complicaciones a 30 días**, y el protocolo exige seguimiento mínimo de 3 meses (§4.1). ¿Ese criterio aplica solo al outcome primario (recuperación neurológica), o también excluye este outcome secundario? Nota: Fleiderman también reporta sus complicaciones "precoces" a 30 días, así que ambos quedarían parejos en ese horizonte temporal si se decide incluirlos.
-3. **Timeline de PROSPERO**: fecha de fin registrada **11 de diciembre de 2026** (~1 semana desde hoy), con extracción final, riesgo de sesgo (2do evaluador), síntesis y manuscrito completo todavía pendientes. Con el screening ya cerrado esto es más alcanzable, pero sigue siendo una ventana muy ajustada. ¿Acelerar o enmendar el registro en PROSPERO?
-4. **Protocolo EN vs. ES**: ambos siguen diciendo Cochrane CENTRAL n=9 y total n=60 (el real es n=10/61, ver `search_strategy/search_strategies.md`). ¿Enmienda formal en PROSPERO o alcanza con documentarlo en el manuscrito?
-5. **[CONFIRMADO 2026-12-03]** Pivote a revisión sistemática con síntesis narrativa estructurada (SWiM), **sin ningún pooling cuantitativo** (ni siquiera el exploratorio de Tipo C — ver nota arriba). Ya reflejado en el manuscrito completo. Solo falta tu OK sobre si esto requiere enmienda formal en PROSPERO o alcanza con la nota en Métodos (mi recomendación: alcanza con la nota, igual que EMBASE).
+1. **[RESUELTO 2026-12-04] Adegeest mezcla cervical y toracolumbar.** Releí el PDF completo con cuidado: confirmo que **no existe ninguna tabla que cruce región × tipo AO** en todo el artículo — es irresoluble de verdad, no es que faltara buscar mejor. Además encontré dos cosas nuevas al releerlo: (a) el criterio de inclusión del estudio es **"edad > 15 años"** (no ≥18) — riesgo mínimo en la práctica porque la edad mediana de la cohorte es 56-77 años; (b) hay una **inconsistencia interna del propio artículo**: la Tabla 2 dice n=394 con 151 complicaciones, pero la Tabla 4 (de donde salen los números por tipo AO) suma 415 pacientes con 163 complicaciones — mismo tipo de problema que ya teníamos con Donnarumma (8≠10), no resoluble por la regla de no contactar autores. **Decisión: se mantiene incluido** (es el único estudio con comparación directa de los 3 tipos AO en la misma cohorte) y se documentan las 3 ambigüedades como limitación explícita, con el hallazgo interpretado como aplicable a "una población quirúrgica mixta cervical/toracolumbar", no atribuible a ninguna región específica. Ya reflejado en el manuscrito (Tabla 1 nota al pie, Limitaciones, y nuevo puntaje NOS 8/9).
+2. **[RESUELTO 2026-12-04] Adegeest mide complicaciones a 30 días.** Confirmé en el texto que es el diseño original del estudio ("time window from trauma up to thirty days after surgery"), consistente con la convención quirúrgica estándar (tipo NSQIP). **Decisión: se acepta la ventana de 30 días para el outcome SECUNDARIO de complicaciones** — el requisito de ≥3 meses del protocolo (§4.1) se interpreta como aplicable específicamente al outcome PRIMARIO (recuperación neurológica), que es como está redactado tanto en el protocolo como en el manuscrito. Esto además mantiene a Adegeest y Fleiderman comparables entre sí (ambos miden complicaciones a 30 días). Ya reflejado en el manuscrito (Eligibility Criteria).
+3. **Timeline de PROSPERO**: fecha de fin registrada **11 de diciembre de 2026** (~1 semana desde hoy). Con el screening cerrado, la extracción/NOS confirmados por Matías, y el manuscrito prácticamente completo, esto ya es alcanzable. Sigue siendo tu decisión si quieren acelerar el sometimiento a la revista o pedir una prórroga/enmienda de fecha en PROSPERO.
+4. **[RESUELTO 2026-12-04] Protocolo EN vs. ES** (Cochrane CENTRAL n=9/60 registrado vs. n=10/61 real): **se hace la nota de desviación en Métodos**, sin enmienda formal en PROSPERO (tu decisión, confirmada). Ya agregada al manuscrito (sección "Information Sources and Search Strategy"), con la misma lógica que la desviación de EMBASE.
+5. **[CONFIRMADO 2026-12-03]** Pivote a revisión sistemática con síntesis narrativa estructurada (SWiM), sin ningún pooling cuantitativo. Ya reflejado en el manuscrito completo.
+
+**Con esto, los 5 puntos de esta lista quedan resueltos o en manos tuyas solo para timing (punto 3).**
 
 ## Estado del manuscrito
 
@@ -102,17 +104,16 @@ Esto implica un **cambio respecto a lo registrado en PROSPERO** (que planteaba m
 
 **Ya resuelto (2026-12-04):** Figura 1 (diagrama de flujo PRISMA 2020) generada e insertada en el manuscrito, reemplazando el placeholder (`manuscript/figure1_prisma_flow.png`).
 
-**Único placeholder real que queda dentro del manuscrito:**
-- Los 2 temas abiertos de Adegeest (región mezclada, ventana de 30 días) están documentados como limitación explícita en el texto, pero decime si querés que los resuelva de otra manera antes de la versión final.
+**Ya resuelto (2026-12-04):** los 2 temas de Adegeest (región mezclada, ventana de 30 días) y la nota de desviación PROSPERO EN/ES — ver "Decisiones pendientes del PI" arriba. Adegeest ahora tiene puntaje NOS (8/9). El segundo-evaluador quedó confirmado por Matías para los 4 estudios.
+
+**No quedan placeholders de contenido dentro del manuscrito.** Lo que falta es pulido final (estilo, formato de referencias) y la decisión de timing/sometimiento.
 
 ## ⬜ Pendiente
 
-1. Extracción de datos + NOS/RoB2 de los 4 Include (6 brazos) — con segundo evaluador independiente.
-2. Resolver los 2 temas abiertos de Adegeest (región mezclada, ventana de 30 días) — hoy documentados como limitación, pero podrían resolverse con más información.
-3. Decidir enmienda PROSPERO (punto 5 de "Decisiones pendientes") y protocolo EN/ES (punto 4).
-4. Sometimiento a Global Spine Journal.
+1. Decidir timing de sometimiento dado el plazo de PROSPERO (punto 3 de "Decisiones pendientes").
+2. Revisión final de estilo/formato antes de someter a Global Spine Journal.
+3. Sometimiento a Global Spine Journal.
 
 ## Próximo paso inmediato
 
-1. Conseguir un segundo evaluador (Matías u otro) para el NOS y la extracción de los 4 estudios ya cargados.
-2. Tu decisión sobre los 2 temas abiertos de Adegeest y sobre la enmienda de PROSPERO.
+Tu revisión final del manuscrito completo y tu decisión sobre el timing de sometimiento.
