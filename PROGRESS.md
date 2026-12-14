@@ -154,6 +154,18 @@ Llegó una segunda evaluación editorial externa, esta vez sobre la versión ya 
 
 **Puntos que el reviewer repitió y que YA habías decidido vos (no se tocaron):** cambiar NOS por JBI, rehacer la búsqueda en EMBASE/Scopus. Se mantienen como estaban, por tu decisión anterior.
 
+## 🔧 Cambio de herramienta de riesgo de sesgo: NOS → JBI para las series de un solo brazo (2026-12-14)
+
+Revertiste tu decisión anterior y pediste el cambio. Resumen de lo hecho:
+
+- **Zou y Adegeest se quedan con NOS** (8/9 cada uno) — ambos tienen un comparador interno real (técnica quirúrgica y tipo AO, respectivamente), así que NOS sigue siendo la herramienta correcta para ellos.
+- **Donnarumma y Fleiderman pasan a evaluarse con el checklist JBI de series de casos** (10 ítems), por ser series de un solo brazo sin comparador, donde el dominio de "comparabilidad" de NOS no se puede puntuar de forma significativa.
+  - Donnarumma: **9/10** criterios cumplidos (Unclear solo en el reporte del outcome, por la inconsistencia interna ya conocida del propio artículo, 8≠10).
+  - Fleiderman: **8/10** criterios cumplidos (Unclear en inclusión consecutiva no declarada explícitamente, y en el reporte del outcome por la ambigüedad de complicaciones-eventos-vs-pacientes).
+  - Nueva planilla: `risk_of_bias/JBI_case_series_template.csv`.
+- **Punto importante que dejé explícito en el manuscrito:** JBI no tiene ningún dominio que evalúe si el estudio tiene comparador — por eso Donnarumma y Fleiderman salen "bien" en JBI (9/10 y 8/10) a pesar de ser, con NOS, "alto riesgo" (5/9). Esto NO es una contradicción: son herramientas que miden cosas distintas (JBI mide calidad del reporte interno de una serie de casos; NOS mide comparabilidad/control de confusión). La limitación real de este review — que ningún estudio de un solo subtipo puede, por diseño, sostener una comparación entre subtipos AO — se mantiene igual de cierta con cualquiera de las dos herramientas. Lo aclaré explícitamente en Métodos, en la Tabla 1 (nota al pie d) y en Resultados, para que no se preste a una lectura equivocada tipo "JBI dice que son de bajo riesgo, entonces la evidencia es sólida".
+- Referencias renumeradas (agregada la cita de JBI: Moola S, Munn Z, Tufanaru C, et al. JBI Manual for Evidence Synthesis. JBI; 2020).
+
 ## Próximo paso inmediato
 
 El manuscrito queda congelado en su contenido científico — no hay más cambios de fondo pendientes. Lo único que falta es el **sometimiento**: en cuanto el PI defina la revista elegida (Global Spine Journal u otra), ajustar el formato/estilo a esa revista específica y someter. Avisar cuando esté definida la revista.
