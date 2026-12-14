@@ -126,12 +126,16 @@ Recibimos una evaluación editorial externa muy extensa (estilo revisor de *Spin
 
 **Otras correcciones que sí apliqué** (válidas, de menor magnitud): reoperación de Zou (0/43) pasó de ser un valor inferido a "Not reported" (la ausencia de falla mecánica no es lo mismo que ausencia de reoperación); se agregó el Abstract estructurado que faltaba; se separó conceptualmente SLIC/TLICS de AO Spine en la Introducción (no son sistemas intercambiables) y se agregó una justificación explícita de por qué Magerl/AO (Fleiderman, 2008) sí se trata como equivalente a AO Spine toracolumbar Tipo C; se aclaró que "predictive validity" en este trabajo significa evidencia de asociación, no discriminación/calibración validada; se suavizaron 3 frases autojustificativas de la Discusión que el reviewer señaló con razón; se agregó una nota sobre la unidad de análisis ambigua de las complicaciones de Fleiderman (eventos vs. pacientes).
 
-**Lo que el reviewer pidió que NO hice (quedan como decisión tuya, no las resolví unilateralmente):**
-- Rehacer la búsqueda en EMBASE/Scopus + búsqueda manual de referencias/citas — ya disclosed como limitación por falta de acceso institucional; rehacerla es un esfuerzo grande que no puedo asumir sin tu decisión.
-- Cambiar el título del manuscrito — está alineado con el título registrado en PROSPERO; cambiarlo es una decisión editorial/de registro, no algo que deba decidir yo solo.
-- Reemplazar Newcastle-Ottawa por JBI para las series de casos — es una opción metodológica válida, pero cambiar la herramienta de riesgo de sesgo a esta altura es una decisión de alcance mayor, te la dejo planteada.
-- Excluir directamente a Donnarumma o Fleiderman — evalué la opción (ver cálculo de sensibilidad arriba) y mi recomendación es mantenerlos con la desviación declarada, pero es tu decisión final si preferís el camino más conservador de excluir.
+**Lo que el reviewer pidió, con la decisión final del PI (2026-12-14):**
+1. **[DECIDIDO] No se rehace la búsqueda** en EMBASE/Scopus ni la búsqueda manual de referencias/citas. Queda como limitación declarada (ya documentada en Métodos/Limitaciones).
+2. **[DECIDIDO] No se cambia el título** del manuscrito. Se mantiene alineado con el título registrado en PROSPERO.
+3. **[DECIDIDO] No se reemplaza Newcastle-Ottawa por JBI.** Se mantiene NOS para los 4 estudios, como está.
+4. **[DECIDIDO] No se excluye a Donnarumma ni a Fleiderman.** Se mantienen incluidos con sus desviaciones declaradas explícitamente (edad de 16 años en Donnarumma; equivalencia Magerl/AO en Fleiderman), tal como quedó en el manuscrito.
+
+## ✅ PROSPERO — CERRADO (2026-12-14)
+
+El PI confirma que el registro en PROSPERO (CRD420261419101) ya fue marcado como completado/finalizado. No se pide prórroga ni enmienda de fecha.
 
 ## Próximo paso inmediato
 
-Tu revisión final del manuscrito completo (ya con las correcciones de esta revisión editorial incorporadas) y tu decisión sobre: (1) el timing de sometimiento dado el plazo de PROSPERO, y (2) los 4 puntos de arriba que dejé para tu decisión.
+El manuscrito queda congelado en su contenido científico — no hay más cambios de fondo pendientes. Lo único que falta es el **sometimiento**: en cuanto el PI defina la revista elegida (Global Spine Journal u otra), ajustar el formato/estilo a esa revista específica y someter. Avisar cuando esté definida la revista.
