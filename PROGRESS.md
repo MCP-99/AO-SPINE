@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-04_
+_Última actualización: 2026-12-14_
 
 ## ✅ Completado
 
@@ -114,6 +114,24 @@ Esto implica un **cambio respecto a lo registrado en PROSPERO** (que planteaba m
 2. Revisión final de estilo/formato antes de someter a Global Spine Journal.
 3. Sometimiento a Global Spine Journal.
 
+## 🔎 Revisión editorial externa (2026-12-14) — qué era real y qué no
+
+Recibimos una evaluación editorial externa muy extensa (estilo revisor de *Spine*/*European Spine Journal*). La traté como hay que tratar cualquier crítica externa: verificando cada afirmación comprobable contra las fuentes primarias antes de actuar, no aceptándola ni rechazándola en bloque.
+
+**Hallazgo real más grave, confirmado y corregido:** Donnarumma et al. dice textualmente *"The youngest was a 16-year-old male patient"* — un paciente menor de 18 años en un estudio incluido bajo el criterio "adultos ≥18 años". No es una ambigüedad, es una violación real del criterio de inclusión. No se puede aislar a ese paciente (el artículo no reporta resultados por edad). Hice un cálculo de sensibilidad: excluirlo movería la tasa de recuperación del 45.5% reportado a un rango de 42.9-47.6% — cambio mínimo. **Decisión: se mantiene incluido, con la desviación declarada explícitamente** en el manuscrito (Tabla 1 nota b, Limitaciones) en vez de ocultarla. Lo mismo ya se había hecho con el "edad >15" de Adegeest — ahora es un patrón consistente, no un doble estándar.
+
+**Otro hallazgo real, confirmado y corregido:** la tabla de `search_strategy/search_strategies.md` y el manuscrito decían "2011–present" (PubMed) y "2016–present" (Cochrane CENTRAL, LILACS), pero el protocolo original (`protocol/protocol_en.md`) dice explícitamente *"No publication date restriction"* — y de hecho así fue: así se explica que Fleiderman (LILACS, 2008) haya sido recuperado por la búsqueda real. La tabla con rangos de fecha específicos era un error de transcripción heredado de mucho antes en el proyecto, nunca verificado hasta ahora. Corregido en ambos archivos.
+
+**Afirmación del reviewer que NO era correcta:** dijo que el registro de ensayo clínico excluido en el diagrama PRISMA (*"Trial registry, no linked results publication"*) era inconsistente con que no buscamos ClinicalTrials.gov. Revisé nuestro propio tracking: ese registro (ChiCTR2600128437, COCH-02) salió de **Cochrane CENTRAL**, no de ClinicalTrials.gov — Cochrane CENTRAL indexa registros de ensayos como parte de su propio corpus. No hay inconsistencia ahí.
+
+**Otras correcciones que sí apliqué** (válidas, de menor magnitud): reoperación de Zou (0/43) pasó de ser un valor inferido a "Not reported" (la ausencia de falla mecánica no es lo mismo que ausencia de reoperación); se agregó el Abstract estructurado que faltaba; se separó conceptualmente SLIC/TLICS de AO Spine en la Introducción (no son sistemas intercambiables) y se agregó una justificación explícita de por qué Magerl/AO (Fleiderman, 2008) sí se trata como equivalente a AO Spine toracolumbar Tipo C; se aclaró que "predictive validity" en este trabajo significa evidencia de asociación, no discriminación/calibración validada; se suavizaron 3 frases autojustificativas de la Discusión que el reviewer señaló con razón; se agregó una nota sobre la unidad de análisis ambigua de las complicaciones de Fleiderman (eventos vs. pacientes).
+
+**Lo que el reviewer pidió que NO hice (quedan como decisión tuya, no las resolví unilateralmente):**
+- Rehacer la búsqueda en EMBASE/Scopus + búsqueda manual de referencias/citas — ya disclosed como limitación por falta de acceso institucional; rehacerla es un esfuerzo grande que no puedo asumir sin tu decisión.
+- Cambiar el título del manuscrito — está alineado con el título registrado en PROSPERO; cambiarlo es una decisión editorial/de registro, no algo que deba decidir yo solo.
+- Reemplazar Newcastle-Ottawa por JBI para las series de casos — es una opción metodológica válida, pero cambiar la herramienta de riesgo de sesgo a esta altura es una decisión de alcance mayor, te la dejo planteada.
+- Excluir directamente a Donnarumma o Fleiderman — evalué la opción (ver cálculo de sensibilidad arriba) y mi recomendación es mantenerlos con la desviación declarada, pero es tu decisión final si preferís el camino más conservador de excluir.
+
 ## Próximo paso inmediato
 
-Tu revisión final del manuscrito completo y tu decisión sobre el timing de sometimiento.
+Tu revisión final del manuscrito completo (ya con las correcciones de esta revisión editorial incorporadas) y tu decisión sobre: (1) el timing de sometimiento dado el plazo de PROSPERO, y (2) los 4 puntos de arriba que dejé para tu decisión.

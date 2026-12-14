@@ -6,14 +6,16 @@ Source: `protocol/protocol_en.md` §5 (executed search, as registered in PROSPER
 
 | Database | Search date | Period covered | Results |
 |---|---|---|---|
-| PubMed/MEDLINE | 2026-08-12 | 2011 – present | 35 |
-| Cochrane CENTRAL | 2026-08-12 | 2016 – present | 10 |
-| LILACS (BVS) | 2026-08-12 | 2016 – present | 16 |
+| PubMed/MEDLINE | 2026-08-12 | No date restriction | 35 |
+| Cochrane CENTRAL | 2026-08-12 | No date restriction | 10 |
+| LILACS (BVS) | 2026-08-12 | No date restriction | 16 |
 | **Total identified** | | | **61** |
 
 **Known limitations:**
 - EMBASE and Scopus excluded — no institutional access at CEMIC.
 - The 10 Cochrane CENTRAL records could not be imported into Rayyan due to a format incompatibility; these must be screened manually outside Rayyan (see `screening/README.md`).
+
+⚠️ **Correction (2026-12-14):** earlier versions of this table (and of the manuscript's Methods section) stated "2011 – present" for PubMed/MEDLINE and "2016 – present" for Cochrane CENTRAL and LILACS. That was wrong and contradicted `protocol/protocol_en.md` §5, which states explicitly "No publication date restriction" — and contradicted the search's own result, since Fleiderman et al (LILACS, 2008) was retrieved and is included in the review despite falling well before a supposed 2016 cutoff. There was never an actual date restriction on any of the three searches; the specific year ranges in the old table were a transcription error, not a description of what was executed. Caught during an external editorial review of the manuscript. Fixed here and in the manuscript's "Information Sources and Search Strategy" section.
 
 ## Record-count reconciliation (final, verified against the actual Rayyan export, 2026-09-17)
 
