@@ -16,7 +16,7 @@ Predictive validity of the AO Spine subaxial cervical and thoracolumbar injury c
 
 ## 1. Background and rationale
 
-The AO Spine classification systems — subaxial cervical (AO Spine CSISS and its predecessor SLIC) and thoracolumbar (AO Spine TLICS / AO TL) — are the most widely adopted morphological spinal fracture classification systems worldwide. Their stated purpose is to guide surgical decision-making and predict clinical outcomes in patients with spinal trauma. However, existing evidence on their predictive validity is heterogeneous and has not been quantitatively synthesized.
+The AO Spine classification systems — subaxial cervical (AO Spine subaxial cervical spine injury classification system and its historical predecessor SLIC) and thoracolumbar (AO Spine TLICS / AO TL) — are the most widely adopted morphological spinal fracture classification systems worldwide. Their stated purpose is to guide surgical decision-making and predict clinical outcomes in patients with spinal trauma. However, existing evidence on their predictive validity is heterogeneous and has not been quantitatively synthesized.
 
 Previous systematic reviews have focused on interobserver and intraobserver reliability (kappa) of these classifications, with moderate to good results. A specific evidence gap remains: it is not precisely known how well the AO morphological subgroup predicts the most clinically relevant outcomes (neurological recovery, complications, and reoperation rate), nor in which subgroups the classification loses predictive power. This systematic review and meta-analysis aims to fill that gap through independent quantitative analysis for each spinal region.
 
@@ -52,7 +52,7 @@ To evaluate the predictive validity of the AO Spine subaxial cervical and thorac
 
 - Prospective or retrospective observational studies, multicenter registries, randomized controlled trials.
 - Adult patients (≥18 years) with cervical subaxial (C3–C7) or thoracolumbar (T1–L5) fracture or fracture-dislocation.
-- Explicit AO Spine classification (CSISS, SLIC, AO TL TLICS) or Magerl AO classification with mapping to AO subtype.
+- Explicit AO Spine classification (AO Spine subaxial cervical, SLIC, AO TL TLICS) or Magerl AO classification with mapping to AO subtype.
 - Report of at least one prespecified outcome with extractable quantitative data.
 - Minimum follow-up of 3 months.
 - Sample size ≥20 patients per cohort.

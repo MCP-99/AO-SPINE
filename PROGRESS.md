@@ -136,6 +136,24 @@ Recibimos una evaluación editorial externa muy extensa (estilo revisor de *Spin
 
 El PI confirma que el registro en PROSPERO (CRD420261419101) ya fue marcado como completado/finalizado. No se pide prórroga ni enmienda de fecha.
 
+## 🔎 Tercera ronda de revisión editorial externa (2026-12-14, misma tarde) — ya sobre la versión corregida
+
+Llegó una segunda evaluación editorial externa, esta vez sobre la versión ya corregida (con abstract, aclaraciones metodológicas, etc.). Encontró 2 problemas reales que corregí, más una serie de mejoras de precisión menores que también apliqué:
+
+**Confirmado y corregido — error real, y viene de MUCHO antes en el proyecto:** el acrónimo **"CSISS"** que usábamos para la clasificación AO Spine subaxial cervical **no es correcto** — verificado con búsqueda externa: CSISS es un sistema distinto (*Cervical Spine Injury Severity Score*), no la clasificación AO Spine. Esto no se originó en el manuscrito: **estaba en el protocolo original registrado en PROSPERO** (`protocol/protocol_en.md` y `protocol_es.md`, desde el principio del proyecto). Corregido en el manuscrito y en las copias locales del protocolo (esto no altera el registro ya cerrado en PROSPERO, solo nuestra documentación interna).
+
+**Confirmado y corregido — válido:** el abstract y resultados presentaban "450 pacientes" como si fuera un número limpio de pacientes únicos, cuando en realidad es la suma de los denominadores de los 6 brazos, y el propio Adegeest tiene una inconsistencia interna entre 321/394/415 pacientes según la tabla. Reescribí el abstract y resultados para aclarar que 450 es la suma de denominadores reportados, no un número confirmado de pacientes únicos.
+
+**Otras mejoras de precisión aplicadas:**
+- "Type C independently associated with complications" → acotado explícitamente a "en la cohorte de Adegeest" en vez de sonar como un hallazgo generalizable, tanto en el abstract como en Discusión.
+- La equivalencia Magerl/AO = AO Spine Tipo C (Fleiderman) pasó de "equivalente" a "equivalencia morfológica operacional adoptada por los autores" — evita sonar como que son el mismo sistema.
+- Agregada una aclaración de que el puntaje NOS mide riesgo de sesgo de diseño, no es una nota de certeza de la evidencia.
+- "comprehensive search" en la Discusión → se sacó "comprehensive" y se agregó explícitamente que no incluyó EMBASE/Scopus ni las búsquedas complementarias planeadas.
+- Arreglado el corte feo de "Netherlands" en la Tabla 1 (ancho de columna).
+- **Sacadas las marcas de borrador** (`DRAFT — not for distribution` del encabezado, y el cuadro `DRAFT STATUS`) — ya no corresponden, dado que el contenido científico quedó cerrado por decisión tuya.
+
+**Puntos que el reviewer repitió y que YA habías decidido vos (no se tocaron):** cambiar NOS por JBI, rehacer la búsqueda en EMBASE/Scopus. Se mantienen como estaban, por tu decisión anterior.
+
 ## Próximo paso inmediato
 
 El manuscrito queda congelado en su contenido científico — no hay más cambios de fondo pendientes. Lo único que falta es el **sometimiento**: en cuanto el PI defina la revista elegida (Global Spine Journal u otra), ajustar el formato/estilo a esa revista específica y someter. Avisar cuando esté definida la revista.
