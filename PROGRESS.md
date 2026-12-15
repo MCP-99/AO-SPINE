@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-14_
+_Última actualización: 2026-12-15_
 
 ## ✅ Completado
 
@@ -186,6 +186,29 @@ El PI adjuntó un nuevo archivo editado externamente (`AO_Spine_manuscript_final
 
 **Tabla Suplementaria con las planillas de riesgo de sesgo por dominio.** El reviewer externo señaló que no hay forma de que un revisor de la revista reproduzca los puntajes NOS/JBI sin ver el desglose ítem por ítem. Esos datos ya existen en `risk_of_bias/NOS_cohort_template.csv` y `risk_of_bias/JBI_case_series_template.csv`. Se podría convertir eso en una Tabla Suplementaria S1 formal dentro del manuscrito. No lo hice todavía porque es una adición de contenido, no una corrección — queda a decisión del PI.
 
+## 🔬 Auditoría científica de cierre (2026-12-15) — los 5 puntos pedidos por el PI
+
+El PI pidió cerrar 5 problemas científicos puntuales antes de pensar en el envío. Volví a las fuentes primarias (releí completos los PDF de Adegeest, Donnarumma y Zou) para resolver cada uno, en vez de solo repasar el texto del manuscrito.
+
+**1. Adegeest: discrepancia 321/394/415 — parcialmente resuelta con el mecanismo exacto.** Releyendo el artículo de Adegeest con atención a sus Tablas 2 y 4, encontré el mecanismo preciso detrás de la discrepancia, que antes solo estaba declarada como "no resoluble":
+- **394** es el total de la cohorte según el abstract y la Tabla 2 del artículo (241 cervical + 91 torácico + 62 lumbar).
+- **415** es el total de la propia Tabla 4 del artículo (la que cruza complicación sí/no por variable), y es internamente consistente: sus filas y columnas, incluida la de clasificación AO, suman exactamente 415 (121 Tipo A + 97 Tipo B + 103 Tipo C + 94 pacientes con clasificación AO no informada/no clara = 415).
+- **321** (121+97+103) es la suma de los tres subgrupos AO dentro de esa Tabla 4 — y es exactamente el número que usamos en nuestra Tabla 1 y Tabla 2, correctamente extraído.
+- Lo que **no se puede resolver** (sin contactar a los autores, prohibido por protocolo) es por qué el total de la Tabla 4 del propio artículo (415) no coincide con el total del abstract/Tabla 2 (394) — una inconsistencia de 21 pacientes que es un error de los autores originales, no nuestro. Esto ya estaba documentado como "no resoluble" en rondas anteriores; ahora el manuscrito explica el mecanismo completo (qué parte sí se pudo rastrear y cuál no), en vez de solo declarar la discrepancia. Actualizado en el Abstract, en Resultados (Study Selection), en la nota al pie a de la Tabla 1, y en Limitaciones.
+
+**2. Riesgo de sesgo: verificación ítem por ítem contra las fuentes primarias — confirmado, sin cambios de puntaje.** Releí Adegeest, Donnarumma y Zou completos y crucé cada ítem de NOS (Adegeest, Zou) y JBI (Donnarumma, Fleiderman) contra el texto real:
+- **Zou (NOS 8/9):** confirmé contra el texto que los dos grupos quirúrgicos son comparables en sexo/edad/mecanismo/nivel/ASIA/TLICS/Cobb/invasión de canal (todos P>0.05, Tabla 1-2 del artículo), que el seguimiento fue 12-19 meses sin pérdidas (43/43), y que no se declara evaluador ciego para el ASIA final (outcome_assessment=0, correcto). Los 8/9 quedan justificados ítem por ítem.
+- **Adegeest (NOS 8/9):** confirmé el ajuste multivariable por edad, ASA y lesión medular (Tabla 6 del artículo) y el resto de los ítems — ya estaban bien documentados en `risk_of_bias/NOS_cohort_template.csv`.
+- **Donnarumma (JBI 9/10):** confirmé contra el texto el criterio de inclusión (C3-C7, desplazamiento), "consecutive patients... operated by one main surgeon from January 2007 to December 2016" (Q4), y sobre todo **verifiqué el detalle exacto de la inconsistencia interna** del propio artículo: el texto dice literalmente "2 Frankel grade in 4, and 1 Frankel grade in 4" = 4+4=8 pacientes, pero el resultado reportado es "10 cases (45%)" — una discrepancia de 8 vs. 10 que ya estábamos señalando correctamente (de ahí el "Unclear" en Q8 de JBI).
+- **Fleiderman (JBI 8/10):** no hay PDF local (solo el link a la revista chilena), así que este no se pudo re-verificar contra la fuente en esta ronda; se mantiene el puntaje ya documentado.
+- No se encontraron errores en los puntajes existentes — se mantienen sin cambios, ahora con mayor confianza porque fueron re-verificados contra el texto completo.
+
+**3. Comparaciones AO / validez predictiva — ya estaba bien resuelto, sin overclaiming encontrado.** Repasé cada mención de "predictive validity", "predicts", "validated" y "generalizable" en todo el manuscrito (14 ocurrencias). Todas están correctamente acotadas: la Introducción define explícitamente que "predictive validity" en este review significa evidencia de asociación, no discriminación/calibración validada; cada hallazgo concreto (sobre todo el de Adegeest) incluye la advertencia explícita de que es un hallazgo dentro de esa cohorte y no debe leerse como una propiedad predictiva validada y generalizable de la clasificación AO. No encontré ninguna frase que sugiriera que se validó la capacidad predictiva entre subtipos. Sin cambios necesarios acá.
+
+**4. Frankel vs. ASIA — ya estaba bien resuelto, reforzado para mayor claridad.** El manuscrito ya distinguía correctamente las escalas por nota al pie (Donnarumma y Fleiderman = Frankel; Zou = AIS/ASIA), y los Métodos ya aclaraban que "these are not identical instruments". Agregué una frase explícita en el cuerpo del texto de Resultados (no solo en la nota al pie) aclarando que las 3 estimaciones de recuperación neurológica no se pueden comparar ni por combinación región-subtipo ni por escala de medición uniforme, nombrando qué estudio usó cada escala directamente en la oración.
+
+**5. Discusión — ya estaba bien acotada, sin cambios de fondo.** Repasé Discusión y Conclusión completas: cada afirmación relevante ya incluye la advertencia de que no debe generalizarse más allá de la cohorte que la produjo. No encontré ninguna conclusión que excediera la evidencia disponible.
+
 ## Próximo paso inmediato
 
-El manuscrito queda congelado en su contenido científico — no hay más cambios de fondo pendientes, salvo la Tabla Suplementaria opcional de arriba. Lo único que falta es el **sometimiento**: en cuanto el PI defina la revista elegida (Global Spine Journal u otra), ajustar el formato/estilo a esa revista específica y someter. Avisar cuando esté definida la revista.
+El manuscrito queda congelado en su contenido científico — no hay más cambios de fondo pendientes, salvo la Tabla Suplementaria opcional mencionada arriba. Lo único que falta es el **sometimiento**: en cuanto el PI defina la revista elegida (Global Spine Journal u otra), ajustar el formato/estilo a esa revista específica y someter. Avisar cuando esté definida la revista.
